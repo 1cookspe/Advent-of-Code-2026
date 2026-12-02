@@ -2,26 +2,6 @@ use std::fs;
 use std::collections::HashMap;
 use std::collections::BinaryHeap;
 
-// fn part_1(priority_counts: &mut BinaryHeap<(u16, u16)>) -> u32 {
-
-//     // Pop off the top 3 numbers
-//     let mut top_product: u32 = 1;
-//     for _i in 0..3 {
-//         let (count, id) = priority_counts.pop().unwrap();
-//         println!("{id} has count {count}");
-//         top_product *= id as u32;
-//     }
-
-//     top_product
-// }
-
-// fn part_2(priority_counts: &mut BinaryHeap<(u16, u16)>) -> u32 {
-//     for (item, val) in priority_counts.into_sorted_vec() {
-//         println!("{item}, {val}");
-//     }
-//     1
-// }
-
 fn main() {
     // Get IDs from text file
     let ids: Vec<u16> = fs::read_to_string("data/day_1.txt")
